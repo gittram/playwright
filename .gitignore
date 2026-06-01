@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+.env
+*.tsbuildinfo
+*.debug
+*.log
+*.playwright-cli
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
